@@ -44,8 +44,8 @@
 
 1. Склонируйте репозиторий:
    ```
-   git clone https://github.com/твой-логин/имя-репозитория.git
-   cd имя-репозитория
+   git clone https://github.com/AnastasiaRyz/cinema-room-rest-service.git
+   cd cinema-room-rest-service
    ```
 2. Соберите и запустите приложение:
 
